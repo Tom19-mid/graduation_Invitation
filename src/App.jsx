@@ -118,7 +118,7 @@ function CongratulationsPanel() {
         src={graduationArtwork}
         alt="Mũ tốt nghiệp và bằng tốt nghiệp cuộn có nơ đỏ"
       />
-      <p className="message-contact">Liên hệ để được hỗ trợ 0763535338 (Ms. Tân)</p>
+      <p className="message-contact">Liên hệ để được hỗ trợ 0763535338 (Mr. Tân)</p>
     </section>
   );
 }
